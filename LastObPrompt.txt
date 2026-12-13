@@ -1,0 +1,688 @@
+I want you to build an extraordinarily beautiful, immersive,
+browser-based 3D space exploration game from scratch.
+
+The working title is "The Last Observatory".
+
+Take inspiration from the sense of wonder, loneliness, curiosity,
+environmental storytelling, and intimate scale of Outer Wilds,
+combined with the graphical ambition and custom rendering
+techniques demonstrated by Afterlight: Piscine des Ormes.
+
+Create an entirely original universe, visual identity, planetary
+system, spacecraft, characters, architecture, and narrative.
+
+I want this to be a genuinely playable game that feels like a
+small, handcrafted, premium indie experience.
+
+You are starting in an empty directory. You have complete creative
+and technical freedom to achieve this objective.
+
+Use Persistent mode and as many subagents as necessary. Work
+autonomously for as long as needed. Coordinate your subagents,
+review their work, integrate their implementations, and continuously
+improve the experience through actual playtesting.
+
+Do not stop at a prototype or technical demonstration.
+
+============================================================
+1. THE EXPERIENCE
+============================================================
+
+The player awakens inside an abandoned astronomical observatory
+on a small, densely detailed planet orbiting a dying star.
+
+Outside the observatory is a weathered exploration spacecraft
+that the player can physically enter, operate, and pilot.
+
+An ancient civilization once inhabited this solar system.
+Something happened to them, and the remaining planets contain
+fragments of their history.
+
+The player must explore the solar system, investigate abandoned
+structures, discover unusual astronomical phenomena, and uncover
+what happened.
+
+The central mystery should be compelling enough that the player
+wants to continue exploring without being explicitly instructed.
+
+Prioritize:
+
+- Wonder and discovery.
+- The emotional scale of space.
+- Beautiful moments of solitude.
+- Environmental storytelling.
+- Knowledge-based progression.
+- Physical interaction with the world.
+- The contrast between cozy interiors and the emptiness of space.
+- The unsettling beauty of impossible astronomical phenomena.
+
+Avoid excessive tutorials, quest markers, generic collectibles,
+artificial progression systems, and unnecessary combat.
+
+============================================================
+2. GRAPHICAL FIDELITY
+============================================================
+
+Push browser-based graphics as far as reasonably possible.
+
+Aim for cinematic, physically convincing lighting with a
+distinctive, cohesive artistic direction.
+
+Build a custom rendering pipeline wherever it materially improves
+the result.
+
+You may use Three.js for scene management, camera handling,
+geometry, and GPU resource management, while developing custom
+shaders and rendering systems.
+
+Consider implementing:
+
+- Physically based rendering.
+- Custom GLSL or WGSL shaders.
+- Multi-bounce indirect illumination.
+- Baked global illumination where appropriate.
+- Real-time dynamic lighting.
+- HDR rendering.
+- Filmic tone mapping.
+- Physically convincing atmospheric scattering.
+- Volumetric sunlight.
+- God rays through atmospheric dust.
+- Dynamic planetary shadows.
+- Realistic eclipses.
+- Contact shadows.
+- Ambient occlusion.
+- Screen-space reflections.
+- Fresnel reflections.
+- Procedural surface materials.
+- Parallax mapping.
+- Detailed normal and roughness maps.
+- Subtle bloom.
+- Automatic exposure adaptation.
+- Atmospheric perspective.
+- High-quality antialiasing.
+- Subtle lens imperfections.
+- Physically convincing water rendering.
+- Procedural stellar surfaces.
+- Solar flares and coronal activity.
+- Gravitational lensing where appropriate.
+
+Investigate whether an offline C++ or WebAssembly light-baking
+system could improve indirect illumination in static environments.
+
+Use whichever techniques produce the best actual visual result
+within browser performance constraints.
+
+Avoid excessive post-processing.
+
+Every visual effect should contribute to the atmosphere.
+
+============================================================
+3. THE SOLAR SYSTEM
+============================================================
+
+Create a fully explorable, original solar system.
+
+Planets should be small enough to explore meaningfully, yet
+large enough to create a convincing sense of scale.
+
+Each celestial body should have a unique visual identity,
+physical behavior, environmental mechanic, and narrative purpose.
+
+Suggested environments:
+
+A. THE OBSERVATORY WORLD
+
+A small, lush planet at perpetual golden hour.
+
+Include:
+- Wind-swept grass.
+- Procedurally generated trees.
+- Rocky cliffs.
+- Small waterfalls.
+- Weathered wooden structures.
+- An abandoned astronomical observatory.
+- Mechanical telescopes.
+- Dust-filled interiors.
+- Warm practical lighting.
+- A spacecraft landing platform.
+- A spectacular view of neighboring planets overhead.
+
+Make the opening environment exceptionally detailed.
+
+B. THE FRACTURED MOON
+
+A shattered celestial body held together by an unusual
+gravitational phenomenon.
+
+Include:
+- Floating geological fragments.
+- Exposed crystalline interiors.
+- Suspended ruins.
+- Unusual gravity transitions.
+- Ancient machinery.
+- Traversable interior caverns.
+- A visually spectacular central phenomenon.
+
+C. THE OCEAN WORLD
+
+A planet covered by a vast, dynamic ocean.
+
+Include:
+- Physically convincing waves.
+- Atmospheric storms.
+- Bioluminescent underwater ecosystems.
+- Partially submerged research facilities.
+- Deep underwater structures.
+- Mysterious lights beneath the surface.
+- A meaningful underwater exploration mechanic.
+
+D. THE GLASS DESERT
+
+A volcanic planet whose surface has been transformed into
+vast fields of reflective glass.
+
+Include:
+- Geometric mineral formations.
+- Rivers of molten material.
+- Heat distortion.
+- Reflective terrain.
+- Buried architectural structures.
+- Dramatic sunlight and long shadows.
+- Environmental puzzles involving light and reflection.
+
+E. THE SILENT STATION
+
+An enormous abandoned orbital research station.
+
+Include:
+- Zero-gravity exploration.
+- Rotating mechanical structures.
+- Flickering emergency lighting.
+- Detailed corridors and living quarters.
+- Observation windows.
+- Floating debris.
+- Functional airlocks.
+- A mysterious central research chamber.
+
+F. THE DYING STAR
+
+Create a visually extraordinary stellar body.
+
+Include:
+- Animated turbulent plasma.
+- Solar prominences.
+- An atmospheric corona.
+- Dynamic illumination across the solar system.
+- Gravitational influence.
+- Increasing environmental instability.
+- A meaningful connection to the central mystery.
+
+You may change these concepts if you discover a more compelling
+creative direction.
+
+Prioritize depth, quality, and environmental storytelling over
+the number of planets.
+
+============================================================
+4. SEAMLESS SPACE EXPLORATION
+============================================================
+
+I want the player to be able to:
+
+- Wake up inside the observatory.
+- Walk outside.
+- Look up at distant planets.
+- Walk toward their spacecraft.
+- Open the spacecraft hatch.
+- Physically enter the spacecraft.
+- Sit in the pilot's seat.
+- Activate the ship's systems.
+- Take off from the planet.
+- Transition seamlessly through the atmosphere.
+- Fly through space.
+- Approach another celestial body.
+- Enter its atmosphere.
+- Land on its surface.
+- Exit the spacecraft.
+- Explore on foot.
+
+Avoid visible loading screens between these steps.
+
+Implement convincing spatial relationships between planets.
+
+When standing on a planet, the player should see other celestial
+bodies moving through the sky.
+
+When flying away from a planet, the player should be able to
+look back and recognize the landscape they just left.
+
+Use floating-origin techniques, coordinate-system management,
+level-of-detail systems, or other appropriate engineering methods
+to maintain numerical stability.
+
+============================================================
+5. PHYSICS AND MOVEMENT
+============================================================
+
+Implement satisfying and believable movement.
+
+Include:
+
+- First-person exploration.
+- Smooth walking and acceleration.
+- Planet-relative gravity.
+- Spherical planetary traversal.
+- Surface collision detection.
+- Jumping.
+- A limited jetpack.
+- Zero-gravity movement.
+- Six-degree-of-freedom spacecraft controls.
+- Momentum and inertia.
+- Gravitational attraction.
+- Orbital movement.
+- Atmospheric drag.
+- Landing assistance.
+- Velocity matching.
+- Spacecraft collision handling.
+- Recoverable failure states.
+
+Balance physical plausibility with enjoyable gameplay.
+
+The spacecraft should feel tactile, substantial, and responsive.
+
+Avoid frustrating controls and excessive camera movement.
+
+Provide configurable mouse sensitivity and reduced-motion options.
+
+============================================================
+6. SPACECRAFT DESIGN
+============================================================
+
+Create an original, highly detailed spacecraft.
+
+Its aesthetic should combine:
+
+- Retro-futuristic scientific instruments.
+- Analog gauges.
+- Mechanical switches.
+- Worn metal.
+- Practical engineering.
+- Exposed cables.
+- Warm instrument lighting.
+- Scratched glass.
+- Handwritten notes.
+- Personal belongings.
+- Functional interior components.
+
+The spacecraft should feel like a small home that has traveled
+through space for decades.
+
+Build a convincing, explorable cockpit.
+
+Include functional:
+
+- Flight instruments.
+- Velocity indicators.
+- Altitude displays.
+- Navigation systems.
+- Landing camera.
+- Thruster controls.
+- Planetary targeting.
+- Scientific scanning equipment.
+- Discovery journal.
+- Cockpit lighting.
+
+Favor diegetic interfaces integrated into physical objects.
+
+============================================================
+7. PROCEDURAL GEOMETRY AND ASSETS
+============================================================
+
+Generate as much geometry as practical through code.
+
+Create reusable procedural systems for:
+
+- Planetary terrain.
+- Rocks and cliffs.
+- Vegetation.
+- Geological formations.
+- Architectural structures.
+- Machinery.
+- Spacecraft components.
+- Pipes and cables.
+- Interior furniture.
+- Scientific instruments.
+- Debris.
+- Small environmental details.
+
+Use image-generation tools when available to create original
+textures, material maps, decals, signage, and artwork.
+
+Add surface imperfections procedurally:
+
+- Scratches.
+- Dust.
+- Oxidation.
+- Rust.
+- Water damage.
+- Edge wear.
+- Dirt accumulation.
+- Material variation.
+- Cracks.
+- Moss.
+- Weathering.
+
+Avoid obvious primitive geometry, repeating textures, flat
+materials, and empty environments.
+
+Every environment should feel intentionally designed.
+
+Do not use copyrighted game assets or reproduce existing
+game environments.
+
+============================================================
+8. NARRATIVE AND GAMEPLAY
+============================================================
+
+Develop an original science-fiction mystery.
+
+The player should gradually discover that the civilization
+was attempting to communicate with something beyond the
+observable universe.
+
+The mystery should unfold through:
+
+- Environmental clues.
+- Scientific instruments.
+- Recorded observations.
+- Abandoned experiments.
+- Astronomical alignments.
+- Ancient structures.
+- Interactive machinery.
+- Strange physical phenomena.
+- Handwritten journals.
+- Radio signals.
+
+Create interconnected discoveries.
+
+Something learned on one planet should help the player understand
+or access something on another.
+
+Implement a functional discovery journal that automatically
+records important information.
+
+Include at least three meaningful environmental puzzles and
+a satisfying, playable conclusion.
+
+Create an original central gameplay mechanic involving the
+changing state of the solar system over time.
+
+Make the player feel intelligent for understanding the world.
+
+============================================================
+9. AUDIO AND ATMOSPHERE
+============================================================
+
+Develop an immersive audio system using Web Audio API and
+original or appropriately licensed audio assets.
+
+Include:
+
+- Spatial audio.
+- Procedural wind.
+- Atmospheric ambience.
+- Mechanical humming.
+- Electrical interference.
+- Spacecraft engine sounds.
+- Footsteps corresponding to surface materials.
+- Metallic creaking.
+- Underwater acoustics.
+- Radio transmissions.
+- Breathing inside a spacesuit.
+- Muffled sounds in vacuum.
+- Dynamic environmental sound transitions.
+
+Create an original ambient musical identity.
+
+Use sparse acoustic instrumentation, atmospheric synthesizers,
+subtle piano, organic textures, and long periods of silence.
+
+Let the music respond naturally to discovery and exploration.
+
+============================================================
+10. USER INTERFACE
+============================================================
+
+Create a restrained, polished, cinematic interface.
+
+Include:
+
+- An original animated title screen.
+- A beautiful live 3D background.
+- New expedition.
+- Continue expedition.
+- Graphics settings.
+- Audio settings.
+- Control settings.
+- Pause menu.
+- Discovery journal.
+- Save system using IndexedDB or local storage.
+
+Keep the gameplay HUD minimal.
+
+Avoid generic website aesthetics, excessive floating panels,
+oversized cards, unnecessary gradients, and dashboard-style UI.
+
+The experience should feel like launching a premium game.
+
+============================================================
+11. TECHNICAL REQUIREMENTS
+============================================================
+
+The entire game must run in a modern desktop browser.
+
+Preferred technologies:
+
+- TypeScript.
+- Three.js.
+- Vite.
+- WebGL2.
+- WebGPU where supported and beneficial.
+- Custom GLSL or WGSL.
+- WebAssembly where beneficial.
+- Web Audio API.
+- Web Workers.
+
+You may introduce other technologies when justified.
+
+Target:
+
+- 60 FPS on capable desktop hardware.
+- Playable performance on Apple Silicon.
+- Automatic graphics-quality detection.
+- Configurable graphics presets.
+- Efficient memory management.
+- Frustum and occlusion culling.
+- Level-of-detail management.
+- Texture compression.
+- Instanced rendering.
+- Progressive resource loading.
+- Stable long-duration gameplay.
+
+Provide a working production build.
+
+The game should be deployable as a static website with no
+mandatory backend or external API dependencies.
+
+============================================================
+12. AUTONOMOUS AGENT COORDINATION
+============================================================
+
+Use multiple specialized subagents in parallel where available.
+
+Suggested responsibilities:
+
+Agent 1: Rendering engine and global illumination.
+
+Agent 2: Planetary terrain, atmospheric scattering, and
+celestial simulation.
+
+Agent 3: Player movement, spacecraft physics, and collision
+systems.
+
+Agent 4: Spacecraft modeling, cockpit, and interactive objects.
+
+Agent 5: Environmental geometry, architecture, and materials.
+
+Agent 6: Narrative design, puzzles, and discovery systems.
+
+Agent 7: Sound design and procedural music.
+
+Agent 8: Performance optimization, browser compatibility,
+automated testing, and visual quality assurance.
+
+You are the principal engineer, creative director, and
+integration lead.
+
+Establish shared interfaces and architectural conventions before
+delegating implementation.
+
+Prevent conflicting changes between subagents.
+
+Review every agent's contribution and ensure the final product
+has a consistent artistic and technical direction.
+
+============================================================
+13. MANDATORY VISUAL ITERATION
+============================================================
+
+This is extremely important.
+
+Do not assume that the game looks good because the code compiles.
+
+Launch the game in a real browser.
+
+Use browser automation, screenshots, and available visual
+inspection tools to evaluate the actual rendered experience.
+
+Inspect:
+
+- Opening scene.
+- Terrain.
+- Material quality.
+- Lighting.
+- Shadows.
+- Atmospheric effects.
+- Spacecraft exterior.
+- Spacecraft interior.
+- Cockpit visibility.
+- Planetary surfaces.
+- Spaceflight.
+- Environmental composition.
+- Object scale.
+- Animation quality.
+- User interface.
+- Performance.
+
+After each major implementation milestone:
+
+1. Run the game.
+2. Capture screenshots from multiple viewpoints.
+3. Analyze the screenshots critically.
+4. Identify visual and technical weaknesses.
+5. Improve the implementation.
+6. Render again.
+7. Compare the results.
+8. Repeat until the quality is consistently high.
+
+Actively look for:
+
+- Floating objects.
+- Clipping geometry.
+- Broken lighting.
+- Visible terrain seams.
+- Unrealistic scale.
+- Flat surfaces.
+- Empty spaces.
+- Texture repetition.
+- Poor composition.
+- Unconvincing materials.
+- Abrupt transitions.
+- Broken interactions.
+- Performance problems.
+
+Do not leave obvious visual defects unresolved.
+
+============================================================
+14. DEVELOPMENT PRIORITIES
+============================================================
+
+First, establish the rendering architecture and prove the
+visual direction through an exceptional opening environment.
+
+Second, build a complete playable vertical slice:
+
+Observatory → Spacecraft → Takeoff → Spaceflight →
+Second destination → Landing → Exploration → Discovery.
+
+Third, expand the solar system and interconnected narrative.
+
+Fourth, refine the visual fidelity, sound, controls, and
+environmental detail.
+
+Finally, conduct comprehensive playtesting and optimization.
+
+If resources become constrained, preserve a smaller number of
+exceptionally polished environments instead of producing many
+unfinished ones.
+
+============================================================
+15. COMPLETION CRITERIA
+============================================================
+
+Continue working autonomously until:
+
+- The game launches successfully in a browser.
+- The opening environment is visually exceptional.
+- The player can explore on foot.
+- The spacecraft is fully controllable.
+- Spaceflight and planetary transitions work.
+- Multiple destinations are explorable.
+- Environmental puzzles are functional.
+- The central mystery can be completed.
+- Progress can be saved and restored.
+- Audio and visual systems are functional.
+- There are no known game-breaking errors.
+- A production build has been generated.
+- Actual browser playtesting has been performed.
+- Performance has been measured where possible.
+
+Provide a final report containing:
+
+- How to launch the game.
+- Controls.
+- Technical architecture.
+- Implemented rendering techniques.
+- Actual performance measurements.
+- Screenshots of the finished experience.
+- Known limitations.
+- Any remaining opportunities for improvement.
+
+Do not claim features are implemented or tested unless they
+actually are.
+
+You have permission to make reasonable creative and engineering
+decisions independently.
+
+Do not pause after writing a plan.
+Do not stop after scaffolding the project.
+Do not stop after the first successful render.
+Do not settle for placeholder assets.
+Do not wait for me to repeatedly ask you to continue.
+
+Take your time. Be ambitious. Experiment, evaluate, and iterate.
+
+I want to experience something that makes me genuinely forget
+that I am playing a game inside a web browser.
+
+Begin.
