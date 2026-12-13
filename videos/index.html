@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071323">
+<title>The Last Observatory · Trailer &amp; walkthrough</title>
+<meta name="description" content="Trailer and complete walkthrough for The Last Observatory, a first-person exploration game for desktop browsers.">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Cinzel;font-weight:500;font-display:swap;src:url(../assets/cinzel-latin-500-normal-B-2dbOfA.woff2) format("woff2"),url(../assets/cinzel-latin-500-normal-DMNTwV-V.woff) format("woff")}
+@font-face{font-family:Cormorant;font-weight:500;font-display:swap;src:url(../assets/cormorant-garamond-latin-500-normal-BsRWmXhO.woff2) format("woff2"),url(../assets/cormorant-garamond-latin-500-normal-zIXX3Q-H.woff) format("woff")}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;font-display:swap;src:url(../assets/cormorant-garamond-latin-500-italic-Y14P-dkT.woff2) format("woff2"),url(../assets/cormorant-garamond-latin-500-italic-DhNIfkTX.woff) format("woff")}
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(../assets/manrope-latin-500-normal-oWi-1Cqs.woff2) format("woff2"),url(../assets/manrope-latin-500-normal-D1DvzhCK.woff) format("woff")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(../assets/manrope-latin-700-normal-Dm28137k.woff2) format("woff2"),url(../assets/manrope-latin-700-normal-CFx_F9Gr.woff) format("woff")}
+@font-face{font-family:"Plex Mono";font-weight:400;font-display:swap;src:url(../assets/ibm-plex-mono-latin-400-normal-B6RhGwqP.woff2) format("woff2"),url(../assets/ibm-plex-mono-latin-400-normal-VQZwGNOI.woff) format("woff")}
+
+:root{
+  --night:#060f1b; --deep:#0b1b2e; --panel:#0e2136; --line:rgba(234,190,119,.22);
+  --gold:#eabe77; --gold-hi:#f6d087; --ink:#ece4d4; --muted:#a3b2c4;
+  --serif:Cormorant,"Cormorant Garamond",Georgia,serif; --display:Cinzel,Georgia,serif;
+  --sans:Manrope,system-ui,sans-serif; --mono:"Plex Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{background:var(--night);color:var(--ink)}
+body{margin:0;font:500 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--gold-hi)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+
+.hero{position:relative;min-height:min(78vh,680px);display:grid;place-items:center;text-align:center;padding:72px 24px 96px;
+  background:linear-gradient(180deg,rgba(6,15,27,.35) 0%,rgba(6,15,27,.55) 55%,var(--night) 100%),url(../art/vesper.webp) center 30%/cover no-repeat}
+.hero-inner{max-width:760px}
+.mark{width:56px;height:56px;border-radius:12px;box-shadow:0 0 40px rgba(246,208,135,.25)}
+.eyebrow{margin:22px 0 6px;font:700 12px/1 var(--sans);letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{margin:0;font:500 clamp(40px,7vw,78px)/1.05 var(--display);letter-spacing:.06em;color:#fff8ea;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+h1 span{display:block;font-size:.62em;letter-spacing:.22em}
+.lede{margin:18px auto 30px;max-width:30em;font:italic 500 clamp(19px,2.4vw,24px)/1.45 var(--serif);color:#f1e9da;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.play{display:inline-flex;align-items:center;gap:12px;padding:15px 30px;border:1px solid var(--gold);border-radius:999px;
+  background:rgba(11,27,46,.72);backdrop-filter:blur(6px);color:var(--gold-hi);text-decoration:none;
+  font:700 14px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;transition:background .2s,color .2s,box-shadow .2s}
+.play:hover{background:var(--gold);color:var(--deep);box-shadow:0 0 34px rgba(234,190,119,.45)}
+.play svg{width:12px;height:12px;fill:currentColor}
+.req{margin:16px 0 0;font-size:13px;color:#cdd6e0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+
+main{max-width:1060px;margin:-40px auto 0;padding:0 24px 40px;position:relative}
+section{margin:0 0 72px}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
+h2{margin:0;font:500 clamp(26px,3.4vw,34px)/1.1 var(--display);letter-spacing:.08em;color:#fff4de}
+.tag{font:400 13px/1 var(--mono);color:var(--muted);letter-spacing:.04em}
+.tag b{color:var(--gold);font-weight:400}
+
+.frame{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 30px 80px -30px rgba(0,0,0,.9),0 0 0 6px rgba(11,27,46,.6)}
+video{display:block;width:100%;height:auto;background:#000}
+.frame.trailer video{aspect-ratio:2/1}
+.frame.walk video{aspect-ratio:1152/720}
+
+details{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,var(--panel),var(--deep))}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:22px 24px}
+summary::-webkit-details-marker{display:none}
+.warn{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);color:var(--gold-hi);font:500 22px/1 var(--display)}
+.sum-text strong{display:block;font:500 19px/1.3 var(--display);letter-spacing:.06em;color:#fff4de}
+.sum-text span{font-size:14px;color:var(--muted)}
+.chev{margin-left:auto;flex:none;width:14px;height:14px;border-right:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s}
+details[open] .chev{transform:rotate(225deg) translate(-3px,-3px)}
+details[open] summary{border-bottom:1px solid var(--line)}
+.open-only,details[open] .closed-only{display:none}
+details[open] .open-only{display:inline}
+.inside{padding:24px}
+.route{margin:0 0 22px;font:500 18px/1.55 var(--serif);color:#ddd5c5}
+.route b{font-family:var(--sans);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:6px}
+
+.chapters{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.chapters button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:54px 1fr;align-content:start;gap:2px 12px;width:100%;height:100%;padding:12px 14px;border-radius:10px;border:1px solid transparent;transition:background .15s,border-color .15s}
+.chapters button:hover{background:rgba(234,190,119,.07);border-color:var(--line)}
+.chapters button.on{background:rgba(234,190,119,.13);border-color:var(--gold)}
+.chapters time{grid-row:span 2;font:400 13px/1.9 var(--mono);color:var(--gold)}
+.chapters .ch{font:700 14px/1.35 var(--sans);color:#fff4de}
+.chapters .n{color:var(--muted);font-weight:500;margin-right:4px}
+.chapters .dir{font-size:13px;line-height:1.45;color:var(--muted)}
+
+.downloads{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;padding:18px 22px;border:1px dashed var(--line);border-radius:12px;font-size:14px;color:var(--muted)}
+.downloads a{text-decoration:none;border-bottom:1px solid rgba(246,208,135,.35)}
+.downloads a:hover{border-color:var(--gold-hi)}
+
+footer{max-width:1060px;margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:640px){.inside,summary{padding:18px}.chapters{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <img class="mark" src="../mark.svg" alt="">
+    <p class="eyebrow">Trailer &amp; walkthrough</p>
+    <h1><span>The Last</span>Observatory</h1>
+    <p class="lede">A first-person exploration game about light, sound and a letter written to the dark.</p>
+    <a class="play" href="../"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z"/></svg>Play the game</a>
+    <p class="req">Desktop browser with WebGL&nbsp;2 · keyboard and mouse · headphones recommended</p>
+  </div>
+</header>
+
+<main>
+  <section id="trailer" aria-labelledby="trailer-h">
+    <div class="head">
+      <h2 id="trailer-h">Trailer</h2>
+      <span class="tag"><b>Spoiler-free</b> · 1:00</span>
+    </div>
+    <div class="frame trailer">
+      <video controls playsinline preload="metadata" poster="trailer-poster.jpg" src="The-Last-Observatory-Trailer.mp4" aria-label="The Last Observatory trailer"></video>
+    </div>
+  </section>
+
+  <section id="walkthrough" aria-labelledby="walk-h">
+    <div class="head">
+      <h2 id="walk-h">Walkthrough</h2>
+      <span class="tag">21 chapters · 12:34</span>
+    </div>
+
+    <details id="spoilers">
+      <summary>
+        <span class="warn" aria-hidden="true">!</span>
+        <span class="sum-text">
+          <strong>Contains spoilers</strong>
+          <span>Every puzzle, the optional paths and both endings. <span class="closed-only">Click to show the walkthrough.</span><span class="open-only">Click to hide it again.</span></span>
+        </span>
+        <span class="chev" aria-hidden="true"></span>
+      </summary>
+
+      <div class="inside">
+        <p class="route"><b>Short route</b> Watch chapters 1, 5, 6, 10, 14 and 18–21. Each witness gives a time of day and a clue to the next instrument. The others are detours and optional puzzles. After either ending, choose <em>Continue expedition</em> to return to the array.</p>
+
+        <div class="frame walk">
+          <video id="wt" controls playsinline preload="none" poster="walkthrough-poster.jpg" src="The-Last-Observatory-Walkthrough.mp4" aria-label="The Last Observatory complete walkthrough"></video>
+        </div>
+
+        <ol class="chapters" id="chapters"></ol>
+      </div>
+    </details>
+  </section>
+
+  <section aria-label="Downloads">
+    <div class="downloads">
+      <span>Download the original files:</span>
+      <a href="https://github.com/Proxian/the-last-observatory/releases/download/videos/The-Last-Observatory-Trailer.mp4">Trailer · 89&nbsp;MB</a>
+      <a href="https://github.com/Proxian/the-last-observatory/releases/download/videos/The-Last-Observatory-Walkthrough.mp4">Walkthrough · 464&nbsp;MB</a>
+      <span>The walkthrough file has a chapter menu in players such as VLC.</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span><a href="../">Play The Last Observatory</a></span>
+  <span><a href="https://github.com/Proxian/the-last-observatory">Source on GitHub</a> · <a href="../THIRD_PARTY.txt">Third-party notices</a></span>
+</footer>
+
+<script>
+const CHAPTERS = [
+  [0,   "Meridian House",            "Read Tavi’s letter and replay the wire by the cup. The notes run high, low, middle."],
+  [21,  "The refractor",             "Scan plate five. In Hush, photograph the spiral after the knocks, then scan the sixth plate."],
+  [47,  "The night orchard",         "Wind the music box. Follow Choir on Reed, tune the leaf in Hush and photograph both wings."],
+  [81,  "The lower spring",          "Wait back from the left post for the warbler. Expose when named. Tune Echo at the spring."],
+  [102, "Flying Moth",               "Open the hatch, walk in, sit and start with R. Chart the Hollow, confirm and press N."],
+  [130, "The three bells",           "Facing the fracture, ring right, left, middle. Bell marks noon."],
+  [162, "The west gallery",          "Give the near pan three seconds. Stand on the far one until your echo opens the lock. Inspect the model."],
+  [197, "The unwritten sky",         "Climb clear, brake and exit Moth. Align both axes of Sky on Reed and listen during Hush."],
+  [227, "The eye of Redwing",        "Select Aster and fly into shadow. In free drift, hold the bright rim in the eye during Crown. Release in Hush."],
+  [276, "The submerged receiver",    "Dive between the rails to the glasshouse. Set band II on the left and listen on the right during Hush. Wave marks evening."],
+  [309, "A visitor on the watch",    "Float still underwater. Hold G through two taps. Raise the camera before lowering the watch."],
+  [338, "Supper at the east window", "Beyond the east window ring the bell once, wait for June, look into her eye and hum."],
+  [357, "The paper fleet",           "Land over 55 m from the pier. With lamps on in Hush, signal two short dark spells and a third of at least three seconds."],
+  [396, "The furnace mirrors",       "Set the west mirror to III and the east to IV. Use the lens in Crown. Glass marks dawn."],
+  [439, "Quay Three",                "Play the archive wire. Look into the memory glass and ring the bell in Ember. Wait for the ferry."],
+  [474, "The rain organ",            "Track Rain over the ridge. Sit, listen to the roll and play 1, 3, 4, 5, 4. Hold Space to watch the crossing."],
+  [534, "The two watches",           "Rise over the brass sun and brake when the rings line up. Use the built-in shutter in Hush."],
+  [567, "The airlock and the cups",  "Open the airlock. In the quarters raise a cup, wait for Hush and touch the rims. Photograph the drop."],
+  [617, "The final array",           "Enclose a print if desired. Seat Glass, Bell, Wave in that order and transmit during Hush."],
+  [643, "Keep the lamp lit",         "Choose Keep the lamp lit. Inspect the print, turn it over, put it down and light the lamp."],
+  [696, "Make the crossing",         "Continue the expedition, reopen the array and resend. Choose Make the crossing, read the print and lift the cup."]
+];
+const video = document.getElementById("wt");
+const list = document.getElementById("chapters");
+const fmt = s => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+const buttons = CHAPTERS.map(([t, name, dir], i) => {
+  const li = document.createElement("li");
+  const b = document.createElement("button");
+  b.type = "button";
+  b.innerHTML = `<time datetime="PT${t}S">${fmt(t)}</time><span class="ch"><span class="n">${String(i + 1).padStart(2, "0")}</span>${name}</span><span class="dir">${dir}</span>`;
+  b.addEventListener("click", () => {
+    video.currentTime = t;
+    video.play().catch(() => {});
+    video.scrollIntoView({ behavior: "smooth", block: "center" });
+  });
+  li.append(b); list.append(li);
+  return b;
+});
+let current = -1;
+video.addEventListener("timeupdate", () => {
+  let i = CHAPTERS.length - 1;
+  while (i > 0 && video.currentTime + 0.25 < CHAPTERS[i][0]) i--;
+  if (i !== current) { buttons[current]?.classList.remove("on"); buttons[i].classList.add("on"); current = i; }
+});
+if (location.hash === "#walkthrough") document.getElementById("spoilers").open = true;
+</script>
+</body>
+</html>

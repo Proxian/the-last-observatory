@@ -4,6 +4,8 @@ A single-player, first-person exploration game that runs in your browser.
 
 ## ▶ [Play it here](https://proxian.github.io/the-last-observatory/)
 
+🎬 **[Watch the trailer and walkthrough](https://proxian.github.io/the-last-observatory/videos/)**. The trailer is spoiler-free; the walkthrough is hidden behind a spoiler warning.
+
 ### What you need
 
 - A recent desktop browser with **WebGL 2** and hardware acceleration turned on

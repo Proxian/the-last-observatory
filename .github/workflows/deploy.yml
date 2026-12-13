@@ -23,6 +23,14 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+      # The videos are too big to keep in git (GitHub's limit is 100 MB per file),
+      # so they live on the "videos" release and are copied into the site here.
+      - name: Add trailer and walkthrough from the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download videos --repo "$GITHUB_REPOSITORY" --pattern '*.mp4' --dir videos
+          ls -l videos
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

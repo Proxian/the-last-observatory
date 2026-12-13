@@ -1,0 +1,2 @@
+# Videos are hosted on the "videos" GitHub Release and copied in at deploy time
+videos/*.mp4
